@@ -1,0 +1,73 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_settings",
+  "info": {
+    "singularName": "site-setting",
+    "pluralName": "site-settings",
+    "displayName": "Site Setting"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "brandName": {
+      "type": "string"
+    },
+    "brandLogo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "footerDescription": {
+      "type": "text"
+    },
+    "email": {
+      "type": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "navLinks": {
+      "type": "json"
+    },
+    "footerQuickLinks": {
+      "type": "json"
+    },
+    "socialLinks": {
+      "type": "json"
+    },
+    "footerCtaTitle": {
+      "type": "string"
+    },
+    "footerCtaHighlight": {
+      "type": "string"
+    },
+    "footerCtaSuffix": {
+      "type": "string"
+    },
+    "footerCtaButtonLabel": {
+      "type": "string"
+    },
+    "footerCtaButtonPath": {
+      "type": "string"
+    },
+    "footerCtaButtonIcon": {
+      "type": "string"
+    },
+    "footerBottomLinks": {
+      "type": "json"
+    },
+    "footerCopyright": {
+      "type": "string"
+    }
+  }
+}

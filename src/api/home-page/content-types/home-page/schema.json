@@ -1,0 +1,212 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroBadge": {
+      "type": "string"
+    },
+    "heroTitleMain": {
+      "type": "string"
+    },
+    "heroTitleHighlight": {
+      "type": "string"
+    },
+    "heroTitleSuffix": {
+      "type": "string"
+    },
+    "heroDescription": {
+      "type": "text"
+    },
+    "heroPrimaryButtonText": {
+      "type": "string"
+    },
+    "heroPrimaryButtonPath": {
+      "type": "string"
+    },
+    "heroSecondaryButtonText": {
+      "type": "string"
+    },
+    "heroSecondaryButtonPath": {
+      "type": "string"
+    },
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "servicesBadge": {
+      "type": "string"
+    },
+    "servicesTitleMain": {
+      "type": "string"
+    },
+    "servicesTitleHighlight": {
+      "type": "string"
+    },
+    "servicesTitleSuffix": {
+      "type": "string"
+    },
+    "servicesDescription": {
+      "type": "text"
+    },
+    "projectsBadge": {
+      "type": "string"
+    },
+    "projectsTitleMain": {
+      "type": "string"
+    },
+    "projectsTitleHighlight": {
+      "type": "string"
+    },
+    "projectsTitleSuffix": {
+      "type": "string"
+    },
+    "projectsDescription": {
+      "type": "text"
+    },
+    "projectsSectionButtonText": {
+      "type": "string"
+    },
+    "projectsSectionButtonPath": {
+      "type": "string"
+    },
+    "statsTitleMain": {
+      "type": "string"
+    },
+    "statsTitleHighlight": {
+      "type": "string"
+    },
+    "statsTitleSuffix": {
+      "type": "string"
+    },
+    "statsDescription": {
+      "type": "text"
+    },
+    "yearsOfExperience": {
+      "type": "integer"
+    },
+    "projectsCompleted": {
+      "type": "integer"
+    },
+    "certificationsCount": {
+      "type": "integer"
+    },
+    "ctaTitleMain": {
+      "type": "string"
+    },
+    "ctaTitleHighlight": {
+      "type": "string"
+    },
+    "ctaTitleSuffix": {
+      "type": "string"
+    },
+    "ctaDescription": {
+      "type": "text"
+    },
+    "ctaButtonText": {
+      "type": "string"
+    },
+    "ctaButtonPath": {
+      "type": "string"
+    },
+    "marqueeEnabled": {
+      "type": "boolean"
+    },
+    "marqueeSeparator": {
+      "type": "string"
+    },
+    "marqueeItems": {
+      "type": "json"
+    },
+    "whyHireMeImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "whyHireMeButtonText": {
+      "type": "string"
+    },
+    "whyHireMeButtonLink": {
+      "type": "string"
+    },
+    "processBadge": {
+      "type": "string"
+    },
+    "processTitleMain": {
+      "type": "string"
+    },
+    "processTitleHighlight": {
+      "type": "string"
+    },
+    "processSteps": {
+      "type": "json"
+    },
+    "testimonialsEnabled": {
+      "type": "boolean"
+    },
+    "testimonialsBadge": {
+      "type": "string"
+    },
+    "testimonialsTitleMain": {
+      "type": "string"
+    },
+    "testimonialsTitleHighlight": {
+      "type": "string"
+    },
+    "testimonialsDescription": {
+      "type": "text"
+    },
+    "testimonialsPlaceholderQuoteMark": {
+      "type": "string"
+    },
+    "testimonialsPlaceholderTitle": {
+      "type": "string"
+    },
+    "testimonialsPlaceholderDescription": {
+      "type": "text"
+    },
+    "testimonialsItems": {
+      "type": "json"
+    },
+    "blogTitleMain": {
+      "type": "string"
+    },
+    "blogTitleSub": {
+      "type": "string"
+    },
+    "blogButtonText": {
+      "type": "string"
+    },
+    "blogButtonPath": {
+      "type": "string"
+    },
+    "blogPosts": {
+      "type": "json"
+    },
+    "ctaInputPlaceholder": {
+      "type": "string"
+    },
+    "ctaHighlights": {
+      "type": "json"
+    }
+  }
+}
